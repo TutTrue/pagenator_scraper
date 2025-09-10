@@ -1,0 +1,4 @@
+server.py
+/venv/
+__pycache__/
+scraper_states/
